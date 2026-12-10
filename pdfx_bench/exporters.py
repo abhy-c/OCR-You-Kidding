@@ -310,6 +310,7 @@ class ResultExporter:
 </head>
 <body>
     <h1>PDFX-Bench Comparison Report</h1>
+    <p><a href="https://abhy-c.github.io/">Built by Abhyudai Chauhan</a></p>
     <p><strong>Document:</strong> {document_id}</p>
     <p><strong>Generated:</strong> {datetime.now().isoformat()}</p>
     

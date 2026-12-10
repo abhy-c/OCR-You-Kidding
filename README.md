@@ -1,5 +1,7 @@
 # PDFXtract-Arena: No-Hallucination PDF Extraction Benchmark
 
+[Built by Abhyudai Chauhan](https://abhy-c.github.io/)
+
 [Portfolio case study](https://abhy-c.github.io/projects/pdfxtract-arena)
 
 A comprehensive PDF extraction benchmark tool that compares multiple extraction methods with zero-hallucination policy. Extract text and tables from PDFs using various extractors, normalize results to a canonical schema, and generate auditable quality reports.
@@ -503,7 +505,9 @@ See `tests/README.md` for detailed testing instructions and requirements.
 
 ## License
 
-MIT. Keep the copyright and permission notices when distributing the code or substantial portions of it. See [LICENSE](LICENSE).
+This release uses the [Common Public Attribution License 1.0](LICENSE). Exhibit B specifies the on-screen credit and portfolio link for covered graphical interfaces, including in larger works.
+
+The [earlier release](https://github.com/abhy-c/OCR-You-Kidding/tree/fd99061e8a91a41e1c832ddd7bb65881bce28dfa) was published under the [MIT license](LICENSE-MIT). That file preserves the prior terms and copyright notices.
 
 ## Acknowledgments
 
